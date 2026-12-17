@@ -1,3 +1,5 @@
+> ⚠️ **Archived / not maintained.** This is an old project kept for reference only. Its dependencies are outdated and have known security issues; do not use it in production.
+
 # Angular17test2
 
 This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.0.6.
